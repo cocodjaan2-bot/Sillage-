@@ -36,3 +36,6 @@ body { background:#FAF8F5; color:#3b2b2f; -webkit-tap-highlight-color:transparen
 .jardin { min-height:140px; padding:12px; font-size:28px; word-break:break-all; border-radius:12px; background:linear-gradient(#eaf4fb 0 55%,#cfe0b4 55%); }
 .plaine { display:flex; align-items:flex-end; min-height:max(560px,80vh); border-radius:16px; background:url(plaine.jpg) center/cover; }
 .plaine > div { width:100%; max-height:45%; overflow:hidden; padding:12px; font-size:30px; word-break:break-all; }
+.fin { background:#fbf1e8; border-radius:14px; overflow:hidden; }
+.fin-carte { background:#fdf6ef; border:1px solid #e6cfae; border-radius:12px; padding:12px; box-shadow:0 2px 6px #721c3414; }
+.tableur { width:100%; border-collapse:collapse; background:#fff; font-size:14px; white-space:nowrap; } .tableur th { background:#721C34; color:#fff; text-align:left; } .tableur th,.tableur td { border:1px solid #d8d2cc; padding:4px 8px; } .tableur tbody tr:nth-child(even) { background:#faf6f0; }
