@@ -1,0 +1,4 @@
+const C='sillage-files',F=["./","app.css","app.js","art1.jpg","art2.png","art3.jpg","art4.jpg","art5.jpg","icon.png","index.html","logo1.png","quran.json","tex1.png","tex2.png","tex3.png","tex4.png","tex5.png","tex6.png"];
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(F)))});
+self.addEventListener('fetch',e=>{const q=e.request;if(q.method!=='GET'||!q.url.startsWith(self.location.origin))return;
+e.respondWith(fetch(q,{cache:'no-cache'}).then(r=>{if(r.ok){const k=r.clone();caches.open(C).then(c=>c.put(q,k))}return r}).catch(()=>caches.match(q,{ignoreSearch:true})))});
